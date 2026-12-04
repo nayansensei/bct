@@ -17,7 +17,7 @@ CREATE THE REPO + PUBLISH (all on github.com, ~5 minutes):
   5. Open it and click: Sem 1 -> Mathematics I -> a book;
      Notices -> the calendar image must SHOW (it's inside the file).
 
-FILES (17): index, sem1, exam-papers, mission, notices, class,
+FILES (15): index, sem1, exam-papers, notices, class,
 drawing, feee-class, saved, mathematics-i, computer-programming-c,
 engineering-physics, engineering-drawing-i, feee,
 engineering-workshop, applied-mechanics + this README.
